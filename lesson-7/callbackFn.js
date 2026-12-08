@@ -24,7 +24,7 @@ console.log(verifyIsAdult(isAdult, announceAge, 97))
 
 /// Fetch
 
-function fetchData(url, callback) {
+export function fetchData(url, callback) {
   fetch(url)
     .then((response) => {
         console.log(response)
@@ -38,9 +38,9 @@ function fetchData(url, callback) {
 }
 
 
-// fetchData('https://jsonplaceholder.typicode.com/todos/1', function(data) {
-//   console.log(data);
-// });
+fetchData('https://jsonplaceholder.typicode.com/todos/1', function(data) {
+  console.log(data);
+});
 
 
 /// ARRAY callbacks
@@ -55,3 +55,10 @@ const numbers = [1, 2, 3, 4, 5];
 const squaredNumbers = numbers.filter((num) => num % 2 === 0);
 
 console.log(squaredNumbers)
+
+
+const generateRandomName = (pattern) => {
+    const names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve'];
+    const randomIndex = Math.floor(Math.random() * names.length);
+    return `${pattern}_${names[randomIndex]}`;
+}
