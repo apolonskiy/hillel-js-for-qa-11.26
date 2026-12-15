@@ -84,16 +84,16 @@
 
 // this and methods of objects
 
-// const person = {
-//     name: "John",
-//     greet: function() {
-//         console.log(`Hello, my name is ${this.name}`);
-//     },
-//     friends: [],
-//     addFriend(friendName){
-//         this.friends.push(friendName)
-//     }
-// };
+const person = {
+    name: "John",
+    greet: function() {
+        console.log(`Hello, my name is ${this.name}`);
+    },
+    friends: [],
+    addFriend(friendName){
+        this.friends.push(friendName)
+    }
+};
 
 // person.greet();
 
