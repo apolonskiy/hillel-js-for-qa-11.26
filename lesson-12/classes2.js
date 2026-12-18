@@ -3,7 +3,7 @@
 
 class Circle {
   #diameter;
-  constructor(radius) {
+      constructor(radius) {
     this._radius = radius;
     this.#diameter = radius * 2;
   }
