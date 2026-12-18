@@ -6,7 +6,7 @@ const animalPrototype = {
 console.log(animalPrototype);
 
 // Створення об'єкта, який успадковує прототип
-const dog =              { name: 'Dog', sound: 'Woof' };
+const dog = { name: 'Dog', sound: 'Woof' };
 console.log(dog);
 dog.__proto__ = animalPrototype;
 
