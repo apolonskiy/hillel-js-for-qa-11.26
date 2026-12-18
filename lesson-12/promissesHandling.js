@@ -1,8 +1,12 @@
-
-
-const promiseA = new Promise((resolve, reject) => setTimeout(() => resolve('Hello'), 900));
-const promiseB = new Promise((_, reject) => setTimeout(() => reject('Promise'), 1000));
-const promiseC =  new Promise((_, reject) => setTimeout(() => reject('All'), 800));
+const promiseA = new Promise((resolve) =>
+    setTimeout(() => resolve('Hello'), 900),
+);
+const promiseB = new Promise((_, reject) =>
+    setTimeout(() => reject('Promise'), 1000),
+);
+const promiseC = new Promise((_, reject) =>
+    setTimeout(() => reject('All'), 800),
+);
 console.time('promisesCollection');
 // const promisesCollection = Promise.all([promiseA, promiseB, promiseC]);
 
@@ -24,10 +28,9 @@ console.time('promisesCollection');
 //   .catch(err => console.log('ERROR', err))
 //   .finally(() => console.timeEnd('promisesCollection'));
 
-
 const promiseAny = Promise.any([promiseA, promiseB, promiseC]);
 
 promiseAny
-  .then(x => console.log(x))
-  .catch(err => console.log('ERROR', err))
-  .finally(() => console.timeEnd('promisesCollection'));
+    .then((x) => console.log(x))
+    .catch((err) => console.log('ERROR', err))
+    .finally(() => console.timeEnd('promisesCollection'));

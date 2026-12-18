@@ -1,4 +1,4 @@
-const name = 'Andrii'
+// const name = 'Andrii';
 
 // const person = {
 //   name: "John",
@@ -29,10 +29,8 @@ const name = 'Andrii'
 // console.log(age); // 30
 // console.log(gender); // "male"
 
-
 // console.log(greensCount);
 // console.log(brownsCount);
-
 
 // ---
 // const person = {
@@ -60,24 +58,41 @@ const name = 'Andrii'
 
 // ---
 
-const person = {name: 'John', age: 30};
+const person = { name: 'John', age: 30 };
 
-const someLargeFn = (name, age, gender = 'male', address = 'Sesame str.', pets = []) => {
+const someLargeFn = (
+    name,
+    age,
+    gender = 'male',
+    address = 'Sesame str.',
+    pets = [],
+) => {
     console.log(`Name: ${name}`);
     console.log(`Age: ${age}`);
     console.log(`Gender: ${gender}`);
     console.log(`Address: ${address}`);
     console.log(`Pets: ${pets.join(', ')}`);
-}
+};
 someLargeFn(person.name, person.age, undefined, undefined, ['Buddy', 'Asila']);
-console.log('\n\n')
-                                        //personData
-                                        // => (personData) => {}
-const someLatgeFnWithDesctruct = ({name, age, gender = 'male', address = 'Sesame str.', pets = []}) => {
+console.log('\n\n');
+// personData
+// => (personData) => {}
+const someLatgeFnWithDesctruct = ({
+    name,
+    age,
+    gender = 'male',
+    address = 'Sesame str.',
+    pets = [],
+}) => {
     console.log(`Name: ${name}`);
     console.log(`Age: ${age}`);
     console.log(`Gender: ${gender}`);
     console.log(`Address: ${address}`);
     console.log(`Pets: ${pets.join(', ')}`);
-}
-someLatgeFnWithDesctruct({pets: ['Buddy', 'Asila'], name: 'John', age: 30, gender: 'nonbinary'});
+};
+someLatgeFnWithDesctruct({
+    pets: ['Buddy', 'Asila'],
+    name: 'John',
+    age: 30,
+    gender: 'nonbinary',
+});

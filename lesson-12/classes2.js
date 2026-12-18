@@ -1,29 +1,26 @@
-
-
-
 class Circle {
-  #diameter;
-      constructor(radius) {
-    this._radius = radius;
-    this.#diameter = radius * 2;
-  }
+    #diameter;
+    constructor(radius) {
+        this._radius = radius;
+        this.#diameter = radius * 2;
+    }
 
-  get radius() {
-    return this._radius;
-  }
+    get radius() {
+        return this._radius;
+    }
 
-  set radius(value) {
-    this._radius = value;
-    this.#diameter = value * 2;
-  }
+    set radius(value) {
+        this._radius = value;
+        this.#diameter = value * 2;
+    }
 
-  get diameter() {
-    return this.#diameter;
-  }
+    get diameter() {
+        return this.#diameter;
+    }
 
-  get area() {
-    return Math.PI * this._radius ** 2;
-  }
+    get area() {
+        return Math.PI * this._radius ** 2;
+    }
 }
 
 const circle = new Circle(5);
