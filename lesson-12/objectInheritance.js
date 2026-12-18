@@ -1,20 +1,12 @@
-
-
 const animalPrototype = {
-  speak() {
-    console.log(`${this.name} says ${this.sound}`);
-  }
+    speak() {
+        console.log(`${this.name} says ${this.sound}`);
+    },
 };
 console.log(animalPrototype);
 
 // Створення об'єкта, який успадковує прототип
-const dog = {
-  name: "Dog",
-  sound: "Woof",
-//   speak() {
-//     console.log(`I am a dog.`);
-//   }
-};
+const dog =         { name: 'Dog', sound: 'Woof' };
 console.log(dog);
 dog.__proto__ = animalPrototype;
 
