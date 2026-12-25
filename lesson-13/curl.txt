@@ -1,0 +1,16 @@
+
+
+curl --url 'https://lms.ithillel.ua/api/lms/chats?user_id=66bcd67755a90fe6fccf0647&skip=0&limit=30' \
+  -H 'Accept: application/json, text/plain, */*' \
+  -H 'Accept-Language: en-US,en;q=0.9,ru;q=0.8,uk;q=0.7,cs;q=0.6,de;q=0.5,pl;q=0.4' \
+  -H 'Connection: keep-alive' \
+  -b '_ga=GA1.1.120989223.1789331390; token=s%invalid; i18next_lng=uk; h_uuid=25ea6706-9809-4c8c-a37f-f80840fe90df; _tt_enable_cookie=1; _ttp=01M6RHECHZ6CTCQ7DF1M9CMBVF_.tt.1.1793972449855; device-referrer=https://www.google.com/; ttcsid=1794328442019::ud1TTFTkBac2EQayzINC.2.1794328452763.0::1.9811.10529::9803.3.940.1466::5507.8.734; ttcsid_D69EF33C77U0KGAU8AU0=1794328442019::yOoTtpmtJbhrLHDFZtF2.2.1794328452763.1; device-source=https://ithillel.ua/coaches/andriy-polonskyy; _ga_18JX6GS2RW=GS2.1.s1797957908$o86$g1$t1797960449$j60$l0$h0' \
+  -H 'If-None-Match: W/"b778-+z1woCN7+9UqHSU9aoBTVV78sWI"' \
+  -H 'Referer: https://lms.ithillel.ua/groups/6a54ff5c505b58f7dfe8d840/lessons/6a54ff5c505b58f7dfe8d85b?article_id=69c3a6fd71fcbf469aa56919' \
+  -H 'Sec-Fetch-Dest: empty' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Sec-Fetch-Site: same-origin' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36' \
+  -H 'sec-ch-ua: "Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"'
