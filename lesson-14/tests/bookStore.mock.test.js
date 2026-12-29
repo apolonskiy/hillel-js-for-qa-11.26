@@ -3,7 +3,7 @@ import { getAllBooksDefault } from '../axios-example';
 
 jest.mock('axios');
 
-test('should fetch users', async () => {
+test('should fetch books', async () => {
     const respData =  { books: [{ isbn: 'qqq' }] } ;
     axios.get.mockResolvedValue(respData);
 
