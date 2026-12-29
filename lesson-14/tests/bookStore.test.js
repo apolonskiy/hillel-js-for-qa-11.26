@@ -12,7 +12,7 @@ describe('Book Store API', () => {
     });
 
     afterEach(async () => {
-        const resp = await deleteAllUserBooks(userId, {
+        await deleteAllUserBooks(userId, {
             Authorization: `Bearer ${token}`
         });
     })
